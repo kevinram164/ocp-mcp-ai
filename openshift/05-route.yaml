@@ -1,0 +1,16 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: ollama
+  namespace: ai-lab
+  labels:
+    app: ollama
+spec:
+  to:
+    kind: Service
+    name: ollama
+  port:
+    targetPort: http
+  # tls:
+  #   termination: edge
+  #   insecureEdgeTerminationPolicy: Redirect

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ollama": {
+      "command": "D:\\OCP\\ocp-mcp-ai\\mcp-server\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\OCP\\ocp-mcp-ai\\mcp-server\\ollama_mcp\\server.py"
+      ],
+      "env": {
+        "OLLAMA_HOST": "http://192.168.1.100:11434",
+        "OLLAMA_MODEL": "qwen2.5:7b"
+      }
+    }
+  }
+}

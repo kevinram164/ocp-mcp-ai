@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ollama-models
+  namespace: ai-lab
+  labels:
+    app: ollama
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      # Model 7B ~5GB; để dư cho nhiều model
+      storage: 50Gi
+  # storageClassName: <your-sc>  # bỏ comment nếu cluster có SC mặc định khác
